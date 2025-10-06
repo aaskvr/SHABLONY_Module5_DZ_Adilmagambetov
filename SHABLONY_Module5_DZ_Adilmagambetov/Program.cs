@@ -5,7 +5,6 @@ using System.IO;
 
 namespace PatternsDemo
 {
-    // -------------------- SINGLETON --------------------
     public sealed class ConfigurationManager
     {
         private static readonly Lazy<ConfigurationManager> instance =
@@ -37,7 +36,6 @@ namespace PatternsDemo
         }
     }
 
-    // -------------------- BUILDER --------------------
     public class Report
     {
         public string Header { get; set; }
@@ -85,7 +83,6 @@ namespace PatternsDemo
         }
     }
 
-    // -------------------- PROTOTYPE --------------------
     public class Product : ICloneable
     {
         public string Name { get; set; }
@@ -119,7 +116,6 @@ namespace PatternsDemo
         }
     }
 
-    // -------------------- MAIN --------------------
     class Program
     {
         static void Main()
